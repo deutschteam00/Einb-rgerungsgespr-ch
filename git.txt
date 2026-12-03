@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Einbürgerungsgespräch: Vorbereitung</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--tx:#1d1d1f;--mu:#6b6b70;--ac:#b4231f;--ac2:#fbe9e7;--ok:#1b7a3d;--bd:#e3dfd6;--okbg:#e4f4ea;--badbg:#fbe4e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17171a;--card:#212125;--tx:#f0eee9;--mu:#a0a0a6;--ac:#ff8a80;--ac2:#3a2523;--ok:#6fd392;--bd:#34343a;--okbg:#1d3a28;--badbg:#44211f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17171a;--card:#212125;--tx:#f0eee9;--mu:#a0a0a6;--ac:#ff8a80;--ac2:#3a2523;--ok:#6fd392;--bd:#34343a;--okbg:#1d3a28;--badbg:#44211f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Georgia,"Times New Roman",serif}
+header{padding:22px 18px 8px;max-width:760px;margin:auto}
+h1{font-size:1.5rem;margin:0 0 4px}
+.sub{color:var(--mu);font:.9rem system-ui,sans-serif;margin:0}
+nav{display:flex;gap:6px;max-width:760px;margin:12px auto;padding:0 14px;overflow-x:auto;font-family:system-ui,sans-serif}
+nav button{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:20px;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{max-width:760px;margin:auto;padding:0 14px 50px;font-family:system-ui,sans-serif}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:12px 0}
+.de{font-family:Georgia,serif;font-size:1.05rem}
+.ru{color:var(--mu);font-size:.9rem}
+button.b{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:.9rem;margin:6px 6px 0 0}
+button.g{background:var(--ac2);color:var(--ac);border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:.9rem;margin:6px 6px 0 0}
+.hid{display:none}
+input[type=text]{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:6px;padding:4px 8px;font-size:1rem;width:9em}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:10px;margin:6px 0;cursor:pointer;font-size:.95rem}
+.ok{background:var(--okbg)!important;border-color:var(--ok)!important}.bad{background:var(--badbg)!important}
+.fc{min-height:140px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;font-size:1.3rem}
+.sc{font-weight:600;color:var(--ok)}
+.note{background:var(--ac2);border-radius:8px;padding:10px;font-size:.88rem;margin:10px 0}
+h2{font-size:1.15rem;margin:22px 0 6px}
+</style></head><body>
+<header><h1>Einbürgerungsgespräch</h1><p class="sub">Vorbereitung auf Loyalitätserklärung und Merkblatt (Anlage 4 und 6)</p></header>
+<nav id="nav"></nav><main id="m"></main>
+<script>
+const V=[["freiheitliche demokratische Grundordnung","свободный демократический правопорядок"],["Volkssouveränität","суверенитет народа"],["Rechtsstaatlichkeit","правовое государство"],["parlamentarische Opposition","парламентская оппозиция"],["Ablösbarkeit der Regierung","возможность смены правительства"],["Unabhängigkeit der Gerichte","независимость судов"],["Gewalt- und Willkürherrschaft","господство насилия и произвола"],["Menschenwürde","человеческое достоинство"],["Gleichberechtigung","равноправие"],["menschenverachtend","античеловечный"],["Bestrebungen verfolgen/unterstützen","преследовать цели / поддерживать стремления"],["Abwendung","отход от прежних взглядов"],["glaubhaft machen","убедительно обосновать"],["Funktionär","функционер"],["wahrheitsgemäß und vollständig","правдиво и полно"],["nach bestem Wissen und Gewissen","по совести и убеждению"],["Einbürgerungsurkunde","свидетельство о натурализации"],["feierliches Bekenntnis","торжественное заявление"],["Rücknahme der Einbürgerung","отзыв гражданства"],["Freiheitsstrafe","лишение свободы"]];
+const Q=[["Warum möchten Sie Deutscher/Deutsche werden?","Ich lebe seit [Anzahl] Jahren in Deutschland. Ich arbeite hier als [Beruf] und meine Familie lebt auch hier. Deutschland ist für mich ein zweites Zuhause geworden. Ich möchte nicht nur hier leben, sondern auch mitbestimmen und wählen dürfen. Deshalb möchte ich die deutsche Staatsangehörigkeit bekommen.","Личные данные подставить свои."],
+["Was bedeutet „freiheitliche demokratische Grundordnung“?","Das ist die Grundordnung im Grundgesetz. Sie ist die Basis für das friedliche Zusammenleben. Am Anfang steht die Würde des Menschen. Dazu gehören freie Wahlen, ein Rechtsstaat und unabhängige Gerichte. Es gibt keine Gewalt- und Willkürherrschaft: Niemand steht über dem Gesetz.","Основа мирной жизни: достоинство человека, выборы, правовое государство, независимые суды."],
+["Nennen Sie drei Prinzipien der FDGO.","Erstens: Alle Staatsgewalt geht vom Volk aus. Das Volk wählt das Parlament in freien und geheimen Wahlen. Zweitens: Die Gerichte sind unabhängig und nur an das Gesetz gebunden. Drittens: Es gibt eine parlamentarische Opposition. Sie kontrolliert die Regierung, und die Regierung kann abgelöst werden.","Запасные: права человека, исключение насилия и произвола."],
+["Was ist Extremismus?","Extremisten wollen die demokratische Ordnung beseitigen oder stark beschädigen. Sie sind oft gewalttätig oder fördern Hass gegen bestimmte Gruppen, zum Beispiel gegen Ausländer, Minderheiten oder Juden. Es gibt Rechtsextremismus, Linksextremismus, Islamismus und Ausländerextremismus. Alle diese Formen sind mit dem Grundgesetz nicht vereinbar.","Четыре формы из памятки."],
+["Waren Sie jemals Mitglied in einer extremistischen Organisation oder haben Sie solche Gruppen unterstützt?","Variante A (wenn es stimmt): Nein. Ich war nie Mitglied in einer extremistischen Organisation, habe nie an extremistischen Demonstrationen teilgenommen und kein Geld für solche Gruppen gespendet.\n\nVariante B (früher ja): Ich war früher [Zeitraum] in [Organisation]. Ich habe mich [wann] davon gelöst, weil [eigene Einsicht].\n\nVariante C (unsicher): Ich bin nicht sicher, ob [Aktivität] als extremistisch gilt. Ich möchte das deshalb ehrlich angeben.","Только правдиво! «Организация» = любое объединение людей, включая религиозную общину; «действия» = демонстрации, сбор пожертвований. При вариантах B и C до собеседования нужна консультация юриста."],
+["Was bedeutet Ihnen die besondere Verantwortung Deutschlands für die NS-Zeit?","Im Nationalsozialismus hat Deutschland furchtbare Verbrechen begangen, vor allem den Holocaust an sechs Millionen Juden. Daraus folgt eine besondere Verantwortung. Deutschland muss die Erinnerung wachhalten und jüdisches Leben schützen. Antisemitismus und Rassismus haben hier keinen Platz. Ich möchte diese Verantwortung auch übernehmen.","Коротко: «Nie wieder. Wir dürfen nie vergessen und müssen jüdisches Leben schützen.»"],
+["Was bedeutet das feierliche Bekenntnis?","„Ich erkläre feierlich, dass ich das Grundgesetz und die Gesetze der Bundesrepublik Deutschland achten und alles unterlassen werde, was ihr schaden könnte.“ Das heißt: Ich verspreche, die Verfassung und die Gesetze zu respektieren. Das Versprechen gilt für die Zukunft, und ich nehme es sehr ernst.","Формулу выучить дословно."],
+["Haben Sie Fragen zu den Dokumenten?","Ich habe eine Frage: Gilt auch die Teilnahme an einer Demonstration als Unterstützung? Wie ist das bei einer Moschee- oder Kulturgemeinde?","Лучше задать один осмысленный вопрос, чем сказать «нет», если что-то неясно."]];
+const C=[["Alle Staatsgewalt geht vom ___ aus.","Volk"],["Die Gerichte sind ___.","unabhängig"],["Die Regierung kann vom Parlament ___ werden.","abgelöst"],["Am Anfang steht die ___ des Menschen.","Würde"],["Wer extremistische Bestrebungen verfolgt, kann nicht ___ werden.","eingebürgert"],["Ich werde alles ___, was dem Grundgesetz schaden könnte.","unterlassen"],["Falsche Angaben sind mit Freiheitsstrafe bis zu ___ Jahren bedroht.","fünf"],["Die Opposition ___ die Regierung.","kontrolliert"]];
+const Z=[["Was bedeutet „Abwendung“?",["Austritt aus einem Verein","Innere Abkehr von früheren extremistischen Bestrebungen","Antrag auf Einbürgerung","Eine Geldstrafe"],1],["Welchen Abschnitt unterschreibt, wer nie extremistisch war?",["2.1","2.2","2.3"],0],["Wie hoch kann die Freiheitsstrafe bei vorsätzlich falschen Angaben sein?",["1 Jahr","3 Jahre","bis zu 5 Jahre","10 Jahre"],2],["Was ist laut Merkblatt eine „Organisation“?",["Nur ein eingetragener Verein","Jeder Personenzusammenschluss","Nur eine Partei"],1],["Reicht der bloße Austritt aus einem Verein für die Abwendung?",["Ja, immer","In der Regel nicht","Nur nach einem Jahr"],1],["Was gehört NICHT zur freiheitlichen demokratischen Grundordnung?",["Unabhängige Gerichte","Parlamentarische Opposition","Die Herrschaft eines „Führers“"],2],["Wann wird das feierliche Bekenntnis regelmäßig abgegeben?",["Nach der Einbürgerung","Vor Aushändigung der Urkunde","Beim ersten Wählen"],1]];
+const $=s=>document.querySelector(s),m=$("#m");
+const T={vok:"Vokabeln",fra:"Fragen & Antworten",ueb:"Übungen",sim:"Simulation"};
+function nav(t){$("#nav").innerHTML=Object.entries(T).map(([k,v])=>`<button class="${k==t?'on':''}" onclick="go('${k}')">${v}</button>`).join("")}
+function go(t){location.hash=t}
+function show(){const t=T[location.hash.slice(1)]?location.hash.slice(1):"vok";nav(t);({vok,fra,ueb,sim})[t]()}
+addEventListener("hashchange",show);
+let fi=0,fr=false;
+function vok(){const [d,r]=V[fi];m.innerHTML=`<div class="card fc" onclick="fr=!fr;vok()">${fr?`<span>${r}</span>`:`<span class="de">${d}</span>`}<span class="ru">${fr?'':'Tippen zum Umdrehen'}</span></div><button class="g" onclick="fi=(fi+V.length-1)%V.length;fr=false;vok()">← zurück</button><button class="b" onclick="fi=(fi+1)%V.length;fr=false;vok()">weiter →</button><button class="g" onclick="fi=Math.floor(Math.random()*V.length);fr=false;vok()">Zufall</button><p class="ru">${fi+1} / ${V.length}</p><h2>Alle Wörter</h2><div class="card">${V.map(v=>`<div><b class="de">${v[0]}</b> <span class="ru">${v[1]}</span></div>`).join("")}</div>`}
+function fra(){m.innerHTML=`<p class="ru">Образцы ответов (B1). Адаптируйте под себя, говорите правду.</p>`+Q.map((q,i)=>`<div class="card"><b class="de">${i+1}. ${q[0]}</b><div><button class="g" onclick="this.parentNode.nextElementSibling.classList.toggle('hid')">Antwort zeigen/verbergen</button></div><div class="hid"><p class="de" style="white-space:pre-line">${q[1]}</p><div class="note">${q[2]}</div></div></div>`).join("")}
+function ueb(){m.innerHTML=`<h2>Lückentext</h2>`+C.map((c,i)=>`<div class="card de">${c[0].replace("___",`<input type="text" id="c${i}" autocomplete="off" autocapitalize="off">`)} <span id="r${i}"></span></div>`).join("")+`<button class="b" onclick="chk()">Prüfen</button> <span class="sc" id="cs"></span><h2>Quiz</h2><div id="qz"></div><div class="sc" id="qs"></div>`;qs=0;qa=0;
+$("#qz").innerHTML=Z.map((z,i)=>`<div class="card"><b class="de">${i+1}. ${z[0]}</b>${z[1].map((o,j)=>`<button class="opt" onclick="pick(this,${i},${j})">${o}</button>`).join("")}</div>`).join("")}
+let qs=0,qa=0;
+function chk(){let n=0;C.forEach((c,i)=>{const v=$("#c"+i).value.trim().toLowerCase(),ok=v==c[1].toLowerCase();n+=ok;$("#r"+i).innerHTML=ok?"✅":`❌ <b>${c[1]}</b>`});$("#cs").textContent=n+" / "+C.length}
+function pick(b,i,j){const p=b.parentNode;if(p.dataset.d)return;p.dataset.d=1;const ok=j==Z[i][2];qa++;qs+=ok;b.classList.add(ok?"ok":"bad");if(!ok)p.querySelectorAll(".opt")[Z[i][2]].classList.add("ok");$("#qs").textContent=`Ergebnis: ${qs} / ${Z.length} (${qa} beantwortet)`}
+let si=0,order=[];
+function sim(){if(!order.length)order=Q.map((_,i)=>i).sort(()=>Math.random()-.5);
+if(si>=order.length){m.innerHTML=`<div class="card"><b>Geschafft!</b><p>Sie haben alle ${Q.length} Fragen durchgesprochen. Wiederholen Sie die schwierigen noch einmal laut.</p></div><button class="b" onclick="si=0;order=[];sim()">Neu starten</button>`;return}
+const q=Q[order[si]];m.innerHTML=`<p class="ru">Beamter/Beamtin fragt (${si+1}/${Q.length}). Antworten Sie laut, dann vergleichen.</p><div class="card"><b class="de">${q[0]}</b></div><button class="g" onclick="document.getElementById('sa').classList.toggle('hid')">Musterantwort</button><button class="b" onclick="si++;sim()">Nächste Frage →</button><div id="sa" class="card hid"><p class="de" style="white-space:pre-line">${q[1]}</p></div><div class="note">Tipp: nicht verstanden? „Entschuldigung, könnten Sie das bitte wiederholen?“</div>`}
+show();
+</script></body></html>
